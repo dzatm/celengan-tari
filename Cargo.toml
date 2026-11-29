@@ -1,0 +1,17 @@
+[package]
+name = "celengan"
+version = "0.1.0"
+edition = "2021"
+description = "Celengan — a Tari Ootle savings-goal vault (Tari November Build Contest, MVP theme)"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Versions to be pinned at build time against the current Tari template docs
+# (entries in the November thread used tari_template_lib 0.37/0.38).
+tari_template_lib = "0.38"
+
+[dev-dependencies]
+tari_template_test_tooling = "0.49"
